@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "need-more-tokens": {
+      "url": "https://www.needmoretokens.com/api/mcp"
+    }
+  }
+}
