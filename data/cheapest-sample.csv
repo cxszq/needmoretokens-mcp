@@ -1,0 +1,9 @@
+model_slug,model_name,price_type,currency,unit,lowest_amount,providers_at_lowest,pricing_url,snapshot_generated_at
+anthropic-claude-haiku-4-5,Anthropic: Claude Haiku 4.5,CACHE_WRITE,USD,1M tokens,1.25,Anthropic,https://www.needmoretokens.com/en-US/models/anthropic-claude-haiku-4-5/pricing,2026-12-19T04:22:58.436Z
+anthropic-claude-haiku-4-5,Anthropic: Claude Haiku 4.5,CACHED_INPUT,USD,1M tokens,0.1,Anthropic,https://www.needmoretokens.com/en-US/models/anthropic-claude-haiku-4-5/pricing,2026-12-19T04:22:58.436Z
+anthropic-claude-haiku-4-5,Anthropic: Claude Haiku 4.5,INPUT_TOKEN,USD,1M tokens,1,DeepInfra; Anthropic; OpenRouter,https://www.needmoretokens.com/en-US/models/anthropic-claude-haiku-4-5/pricing,2026-12-19T04:22:58.436Z
+anthropic-claude-haiku-4-5,Anthropic: Claude Haiku 4.5,OUTPUT_TOKEN,USD,1M tokens,5,DeepInfra; Anthropic; OpenRouter,https://www.needmoretokens.com/en-US/models/anthropic-claude-haiku-4-5/pricing,2026-12-19T04:22:58.436Z
+openai-gpt-5-6-sol,OpenAI: GPT-5.6 Sol,CACHE_WRITE,USD,1M tokens,6.25,OpenAI,https://www.needmoretokens.com/en-US/models/openai-gpt-5-6-sol/pricing,2026-12-19T04:22:58.436Z
+openai-gpt-5-6-sol,OpenAI: GPT-5.6 Sol,CACHED_INPUT,USD,1M tokens,0.5,OpenAI,https://www.needmoretokens.com/en-US/models/openai-gpt-5-6-sol/pricing,2026-12-19T04:22:58.436Z
+openai-gpt-5-6-sol,OpenAI: GPT-5.6 Sol,INPUT_TOKEN,USD,1M tokens,5,OpenRouter; OpenAI,https://www.needmoretokens.com/en-US/models/openai-gpt-5-6-sol/pricing,2026-12-19T04:22:58.436Z
+openai-gpt-5-6-sol,OpenAI: GPT-5.6 Sol,OUTPUT_TOKEN,USD,1M tokens,30,OpenRouter; OpenAI,https://www.needmoretokens.com/en-US/models/openai-gpt-5-6-sol/pricing,2026-12-19T04:22:58.436Z

@@ -1,0 +1,143 @@
+{
+  "source": "Need More Tokens (needmoretokens.com)",
+  "sourceApi": "https://www.needmoretokens.com/api/v1/free-tokens?limit=50",
+  "generatedAt": "2026-12-19T04:22:56.047Z",
+  "totalMatched": 8,
+  "hiddenStaleCount": 7,
+  "note": "Evidence-backed API free tiers only. Quotas and conditions change; each entry carries lastVerifiedAt and a citable model page URL. A listing is a record with evidence, not an endorsement.",
+  "items": [
+    {
+      "provider": "Cohere",
+      "providerSlug": "cohere",
+      "model": "Cohere: Command A",
+      "modelSlug": "cohere-command-a",
+      "title": "Cohere · Cohere: Command A · Trial",
+      "quotas": [
+        {
+          "metricType": "REQUESTS",
+          "amount": "1000.000000",
+          "period": "MONTH"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-17T17:45:00.000Z",
+      "url": "https://www.needmoretokens.com/en-US/models/cohere-command-a"
+    },
+    {
+      "provider": "Google Gemini",
+      "providerSlug": "google-gemini",
+      "model": "Google: Gemini 4 Hydrogen",
+      "modelSlug": "google-gemini-4-hydrogen",
+      "title": "Google Gemini · Google: Gemini 4 Hydrogen · Free",
+      "quotas": [
+        {
+          "metricType": "TOKENS",
+          "amount": null,
+          "period": "NONE"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-17T17:45:00.000Z",
+      "url": "https://www.needmoretokens.com/en-US/models/google-gemini-4-hydrogen"
+    },
+    {
+      "provider": "OpenRouter",
+      "providerSlug": "openrouter",
+      "model": "Google: Gemma 4 31B (free)",
+      "modelSlug": "google-gemma-4-31b-it-free",
+      "title": "OpenRouter · Google: Gemma 4 31B (free) · Free models (:free)",
+      "quotas": [
+        {
+          "metricType": "REQUESTS",
+          "amount": "50.000000",
+          "period": "DAY"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-17T17:45:00.000Z",
+      "url": "https://www.needmoretokens.com/en-US/models/google-gemma-4-31b-it-free"
+    },
+    {
+      "provider": "NVIDIA NIM",
+      "providerSlug": "nvidia-nim",
+      "model": "NVIDIA: Nemotron 3 Ultra",
+      "modelSlug": "nvidia-nemotron-3-ultra-550b-a55b",
+      "title": "NVIDIA NIM · NVIDIA: Nemotron 3 Ultra · Free prototyping",
+      "quotas": [
+        {
+          "metricType": "REQUESTS",
+          "amount": null,
+          "period": "NONE"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-17T17:45:00.000Z",
+      "url": "https://www.needmoretokens.com/en-US/models/nvidia-nemotron-3-ultra-550b-a55b"
+    },
+    {
+      "provider": "Cloudflare Workers AI",
+      "providerSlug": "cloudflare-workers-ai",
+      "model": "OpenAI: gpt-oss-120b",
+      "modelSlug": "openai-gpt-oss-120b",
+      "title": "Cloudflare Workers AI · OpenAI: gpt-oss-120b · Workers Free",
+      "quotas": [
+        {
+          "metricType": "CREDITS",
+          "amount": "10000.000000",
+          "period": "DAY"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-17T17:45:00.000Z",
+      "url": "https://www.needmoretokens.com/en-US/models/openai-gpt-oss-120b"
+    },
+    {
+      "provider": "Groq",
+      "providerSlug": "groq",
+      "model": "OpenAI: gpt-oss-120b",
+      "modelSlug": "openai-gpt-oss-120b",
+      "title": "Groq · OpenAI: gpt-oss-120b · Free",
+      "quotas": [
+        {
+          "metricType": "REQUESTS",
+          "amount": "100.000000",
+          "period": "DAY"
+        },
+        {
+          "metricType": "TOKENS",
+          "amount": "200000.000000",
+          "period": "DAY"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-17T17:45:00.000Z",
+      "url": "https://www.needmoretokens.com/en-US/models/openai-gpt-oss-120b"
+    },
+    {
+      "provider": "SambaNova",
+      "providerSlug": "sambanova",
+      "model": "OpenAI: gpt-oss-120b",
+      "modelSlug": "openai-gpt-oss-120b",
+      "title": "SambaNova · OpenAI: gpt-oss-120b · Free Tier",
+      "quotas": [
+        {
+          "metricType": "REQUESTS",
+          "amount": "20.000000",
+          "period": "DAY"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-17T17:45:00.000Z",
+      "url": "https://www.needmoretokens.com/en-US/models/openai-gpt-oss-120b"
+    },
+    {
+      "provider": "Z AI (Zhipu AI)",
+      "providerSlug": "z-ai-zhipu-ai",
+      "model": "Z.ai: GLM 4.7 Flash",
+      "modelSlug": "z-ai-glm-4-7-flash",
+      "title": "Z AI (Zhipu AI) · Z.ai: GLM 4.7 Flash · GLM Flash free models",
+      "quotas": [
+        {
+          "metricType": "TOKENS",
+          "amount": null,
+          "period": "NONE"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-17T17:45:00.000Z",
+      "url": "https://www.needmoretokens.com/en-US/models/z-ai-glm-4-7-flash"
+    }
+  ]
+}

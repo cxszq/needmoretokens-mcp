@@ -1,0 +1,101 @@
+{
+  "source": "Need More Tokens (needmoretokens.com)",
+  "generatedAt": "2026-12-19T04:22:58.436Z",
+  "scope": "Dated sample, not a full price dump. Lowest evidence-backed price per lane (price type x currency x unit x region) for representative models, from GET /api/v1/models/{slug}/cheapest. Lanes are never compared with each other. For current data use the public API or MCP server.",
+  "models": [
+    {
+      "slug": "anthropic-claude-haiku-4-5",
+      "name": "Anthropic: Claude Haiku 4.5",
+      "url": "https://www.needmoretokens.com/en-US/models/anthropic-claude-haiku-4-5",
+      "pricingUrl": "https://www.needmoretokens.com/en-US/models/anthropic-claude-haiku-4-5/pricing",
+      "lanes": [
+        {
+          "priceType": "CACHE_WRITE",
+          "currency": "USD",
+          "unit": "1M tokens",
+          "lowestAmount": 1.25,
+          "providersAtLowest": [
+            "Anthropic"
+          ]
+        },
+        {
+          "priceType": "CACHED_INPUT",
+          "currency": "USD",
+          "unit": "1M tokens",
+          "lowestAmount": 0.1,
+          "providersAtLowest": [
+            "Anthropic"
+          ]
+        },
+        {
+          "priceType": "INPUT_TOKEN",
+          "currency": "USD",
+          "unit": "1M tokens",
+          "lowestAmount": 1,
+          "providersAtLowest": [
+            "DeepInfra",
+            "Anthropic",
+            "OpenRouter"
+          ]
+        },
+        {
+          "priceType": "OUTPUT_TOKEN",
+          "currency": "USD",
+          "unit": "1M tokens",
+          "lowestAmount": 5,
+          "providersAtLowest": [
+            "DeepInfra",
+            "Anthropic",
+            "OpenRouter"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "openai-gpt-5-6-sol",
+      "name": "OpenAI: GPT-5.6 Sol",
+      "url": "https://www.needmoretokens.com/en-US/models/openai-gpt-5-6-sol",
+      "pricingUrl": "https://www.needmoretokens.com/en-US/models/openai-gpt-5-6-sol/pricing",
+      "lanes": [
+        {
+          "priceType": "CACHE_WRITE",
+          "currency": "USD",
+          "unit": "1M tokens",
+          "lowestAmount": 6.25,
+          "providersAtLowest": [
+            "OpenAI"
+          ]
+        },
+        {
+          "priceType": "CACHED_INPUT",
+          "currency": "USD",
+          "unit": "1M tokens",
+          "lowestAmount": 0.5,
+          "providersAtLowest": [
+            "OpenAI"
+          ]
+        },
+        {
+          "priceType": "INPUT_TOKEN",
+          "currency": "USD",
+          "unit": "1M tokens",
+          "lowestAmount": 5,
+          "providersAtLowest": [
+            "OpenRouter",
+            "OpenAI"
+          ]
+        },
+        {
+          "priceType": "OUTPUT_TOKEN",
+          "currency": "USD",
+          "unit": "1M tokens",
+          "lowestAmount": 30,
+          "providersAtLowest": [
+            "OpenRouter",
+            "OpenAI"
+          ]
+        }
+      ]
+    }
+  ]
+}

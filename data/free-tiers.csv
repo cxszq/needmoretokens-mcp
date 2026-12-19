@@ -1,0 +1,10 @@
+provider,provider_slug,model,model_slug,title,quota_metric,quota_amount,quota_period,last_verified_at,url
+Cohere,cohere,Cohere: Command A,cohere-command-a,Cohere · Cohere: Command A · Trial,REQUESTS,1000.000000,MONTH,2026-12-17T17:45:00.000Z,https://www.needmoretokens.com/en-US/models/cohere-command-a
+Google Gemini,google-gemini,Google: Gemini 4 Hydrogen,google-gemini-4-hydrogen,Google Gemini · Google: Gemini 4 Hydrogen · Free,TOKENS,,NONE,2026-12-17T17:45:00.000Z,https://www.needmoretokens.com/en-US/models/google-gemini-4-hydrogen
+OpenRouter,openrouter,Google: Gemma 4 31B (free),google-gemma-4-31b-it-free,OpenRouter · Google: Gemma 4 31B (free) · Free models (:free),REQUESTS,50.000000,DAY,2026-12-17T17:45:00.000Z,https://www.needmoretokens.com/en-US/models/google-gemma-4-31b-it-free
+NVIDIA NIM,nvidia-nim,NVIDIA: Nemotron 3 Ultra,nvidia-nemotron-3-ultra-550b-a55b,NVIDIA NIM · NVIDIA: Nemotron 3 Ultra · Free prototyping,REQUESTS,,NONE,2026-12-17T17:45:00.000Z,https://www.needmoretokens.com/en-US/models/nvidia-nemotron-3-ultra-550b-a55b
+Cloudflare Workers AI,cloudflare-workers-ai,OpenAI: gpt-oss-120b,openai-gpt-oss-120b,Cloudflare Workers AI · OpenAI: gpt-oss-120b · Workers Free,CREDITS,10000.000000,DAY,2026-12-17T17:45:00.000Z,https://www.needmoretokens.com/en-US/models/openai-gpt-oss-120b
+Groq,groq,OpenAI: gpt-oss-120b,openai-gpt-oss-120b,Groq · OpenAI: gpt-oss-120b · Free,REQUESTS,100.000000,DAY,2026-12-17T17:45:00.000Z,https://www.needmoretokens.com/en-US/models/openai-gpt-oss-120b
+Groq,groq,OpenAI: gpt-oss-120b,openai-gpt-oss-120b,Groq · OpenAI: gpt-oss-120b · Free,TOKENS,200000.000000,DAY,2026-12-17T17:45:00.000Z,https://www.needmoretokens.com/en-US/models/openai-gpt-oss-120b
+SambaNova,sambanova,OpenAI: gpt-oss-120b,openai-gpt-oss-120b,SambaNova · OpenAI: gpt-oss-120b · Free Tier,REQUESTS,20.000000,DAY,2026-12-17T17:45:00.000Z,https://www.needmoretokens.com/en-US/models/openai-gpt-oss-120b
+Z AI (Zhipu AI),z-ai-zhipu-ai,Z.ai: GLM 4.7 Flash,z-ai-glm-4-7-flash,Z AI (Zhipu AI) · Z.ai: GLM 4.7 Flash · GLM Flash free models,TOKENS,,NONE,2026-12-17T17:45:00.000Z,https://www.needmoretokens.com/en-US/models/z-ai-glm-4-7-flash
