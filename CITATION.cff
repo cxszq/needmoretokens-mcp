@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: >-
+  If you use this data, please cite it as below and link back to
+  needmoretokens.com. When citing a specific figure, also cite the model,
+  provider, or board page it came from and include the last-checked date
+  shown there.
+title: "Need More Tokens — cross-channel LLM API prices and free AI credits"
+type: dataset
+authors:
+  - name: "Need More Tokens"
+    website: "https://www.needmoretokens.com"
+abstract: >-
+  Documentation, directory metadata, and a dated data snapshot for Need
+  More Tokens, which tracks what official APIs, aggregators, and
+  relay/reseller sites actually charge for the same LLM (input, output,
+  and cache prices per 1M tokens), with evidence links and verification
+  dates. As of 2026-12-19 it covers 2,906 channel prices across 733
+  models, plus 8 evidence-backed API free tiers, 40 coding-plan tiers from
+  13 providers, and cheapest-provider boards for 13 model families, each
+  ranked within pricing lanes against the official price where one
+  exists. The service is a hosted, read-only remote MCP server
+  (https://www.needmoretokens.com/api/mcp) and public REST API; the dated
+  snapshot files in data/ are licensed under CC BY 4.0.
+keywords:
+  - llm
+  - api-pricing
+  - free-ai-api
+  - mcp
+  - model-context-protocol
+  - ai-credits
+  - coding-plans
+  - price-comparison
+license: MIT
+url: "https://www.needmoretokens.com"
+repository-code: "https://github.com/cxszq/needmoretokens-mcp"
+date-released: "2026-12-19"
+preferred-citation:
+  type: website
+  title: "Need More Tokens — cross-channel LLM API prices and free AI credits"
+  authors:
+    - name: "Need More Tokens"
+  url: "https://www.needmoretokens.com"
+  year: 2026

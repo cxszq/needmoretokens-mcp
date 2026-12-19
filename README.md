@@ -1,8 +1,10 @@
 # Need More Tokens — MCP Server & Public API
 
+<p align="center"><img src="https://www.needmoretokens.com/logo-400.png" alt="Need More Tokens logo" width="120" height="120"></p>
+
 Cross-channel LLM API prices and free AI credits, with evidence links and verification dates.
 
-Need More Tokens tracks what official APIs, aggregators, and relay/reseller sites actually charge for the same LLM — input, output, and cache prices per 1M tokens. As of 2026-12-18 it covers 2,898 channel prices across 725 models, plus 8 evidence-backed API free tiers, 40 coding-plan tiers from 13 providers, and cheapest-provider boards for 13 model families (each ranked within pricing lanes against the official price where one exists). (Counts change as data is re-verified; see the live site for current numbers.)
+Need More Tokens tracks what official APIs, aggregators, and relay/reseller sites actually charge for the same LLM — input, output, and cache prices per 1M tokens. As of 2026-12-19 it covers 2,906 channel prices across 733 models, plus 8 evidence-backed API free tiers, 40 coding-plan tiers from 13 providers, and cheapest-provider boards for 13 model families (each ranked within pricing lanes against the official price where one exists). (Counts change as data is re-verified; see the live site for current numbers.)
 
 This repository contains documentation, directory metadata and a dated data snapshot (see below). The service itself is a hosted, read-only remote MCP server and public REST API — there is nothing to install or run locally.
 
@@ -31,7 +33,7 @@ Claude Code:
 claude mcp add --transport http needmoretokens https://www.needmoretokens.com/api/mcp
 ```
 
-The same configuration is in [`.mcp.json`](.mcp.json) in this repository, and the Official MCP Registry metadata is in [`server.json`](server.json) (`com.needmoretokens/need-more-tokens`).
+Step-by-step setup instructions for AI coding agents are in [`llms-install.md`](llms-install.md). The same configuration is in [`.mcp.json`](.mcp.json) in this repository, and the Official MCP Registry metadata is in [`server.json`](server.json) (`com.needmoretokens/need-more-tokens`).
 
 ### Tools
 
