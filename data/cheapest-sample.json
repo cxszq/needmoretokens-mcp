@@ -1,6 +1,6 @@
 {
   "source": "Need More Tokens (needmoretokens.com)",
-  "generatedAt": "2026-12-19T04:22:58.436Z",
+  "generatedAt": "2026-12-19T05:53:59.208Z",
   "scope": "Dated sample, not a full price dump. Lowest evidence-backed price per lane (price type x currency x unit x region) for representative models, from GET /api/v1/models/{slug}/cheapest. Lanes are never compared with each other. For current data use the public API or MCP server.",
   "models": [
     {

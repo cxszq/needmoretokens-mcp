@@ -1,7 +1,7 @@
 {
   "source": "Need More Tokens (needmoretokens.com)",
   "sourceApi": "https://www.needmoretokens.com/api/v1/free-tokens?limit=50",
-  "generatedAt": "2026-12-19T04:22:56.047Z",
+  "generatedAt": "2026-12-19T05:53:55.426Z",
   "totalMatched": 8,
   "hiddenStaleCount": 7,
   "note": "Evidence-backed API free tiers only. Quotas and conditions change; each entry carries lastVerifiedAt and a citable model page URL. A listing is a record with evidence, not an endorsement.",

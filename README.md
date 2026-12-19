@@ -2,7 +2,7 @@
 
 Cross-channel LLM API prices and free AI credits, with evidence links and verification dates.
 
-Need More Tokens tracks what official APIs, aggregators, and relay/reseller sites actually charge for the same LLM — input, output, and cache prices per 1M tokens. As of 2026-12-18 it covers 2,891 channel prices across 725 models, plus 8 evidence-backed API free tiers and 40 coding-plan tiers from 13 providers. (Counts change as data is re-verified; see the live site for current numbers.)
+Need More Tokens tracks what official APIs, aggregators, and relay/reseller sites actually charge for the same LLM — input, output, and cache prices per 1M tokens. As of 2026-12-18 it covers 2,898 channel prices across 725 models, plus 8 evidence-backed API free tiers, 40 coding-plan tiers from 13 providers, and cheapest-provider boards for 13 model families (each ranked within pricing lanes against the official price where one exists). (Counts change as data is re-verified; see the live site for current numbers.)
 
 This repository contains documentation, directory metadata and a dated data snapshot (see below). The service itself is a hosted, read-only remote MCP server and public REST API — there is nothing to install or run locally.
 
@@ -120,7 +120,7 @@ or the [price-spread report](https://www.needmoretokens.com/en-US/reports/price-
 - API price comparison: https://www.needmoretokens.com/en-US/api-pricing
 - Coding plan comparison: https://www.needmoretokens.com/en-US/coding-plans
 - LLM API price-spread report: https://www.needmoretokens.com/en-US/reports/price-spread
-- Cheapest API by model family: [Claude](https://www.needmoretokens.com/en-US/cheapest-claude-api) · [GPT](https://www.needmoretokens.com/en-US/cheapest-gpt-api) · [Gemini](https://www.needmoretokens.com/en-US/cheapest-gemini-api) · [DeepSeek](https://www.needmoretokens.com/en-US/cheapest-deepseek-api) · [Qwen](https://www.needmoretokens.com/en-US/cheapest-qwen-api) · [GLM](https://www.needmoretokens.com/en-US/cheapest-glm-api) · [Grok](https://www.needmoretokens.com/en-US/cheapest-grok-api) · [Kimi](https://www.needmoretokens.com/en-US/cheapest-kimi-api) · [MiniMax](https://www.needmoretokens.com/en-US/cheapest-minimax-api) · [MiMo](https://www.needmoretokens.com/en-US/cheapest-mimo-api) · [Tencent Hy](https://www.needmoretokens.com/en-US/cheapest-tencent-hy-api)
+- Cheapest API by model family: [Claude](https://www.needmoretokens.com/en-US/cheapest-claude-api) · [GPT](https://www.needmoretokens.com/en-US/cheapest-gpt-api) · [Gemini](https://www.needmoretokens.com/en-US/cheapest-gemini-api) · [DeepSeek](https://www.needmoretokens.com/en-US/cheapest-deepseek-api) · [Qwen](https://www.needmoretokens.com/en-US/cheapest-qwen-api) · [GLM](https://www.needmoretokens.com/en-US/cheapest-glm-api) · [Grok](https://www.needmoretokens.com/en-US/cheapest-grok-api) · [Kimi](https://www.needmoretokens.com/en-US/cheapest-kimi-api) · [MiniMax](https://www.needmoretokens.com/en-US/cheapest-minimax-api) · [MiMo](https://www.needmoretokens.com/en-US/cheapest-mimo-api) · [Tencent Hy](https://www.needmoretokens.com/en-US/cheapest-tencent-hy-api) · [Mistral](https://www.needmoretokens.com/en-US/cheapest-mistral-api) · [Gemma](https://www.needmoretokens.com/en-US/cheapest-gemma-api)
 - Token cost calculator: https://www.needmoretokens.com/en-US/tools/token-cost-calculator
 - Methodology: https://www.needmoretokens.com/en-US/methodology
 - API & MCP documentation: https://www.needmoretokens.com/en-US/api-docs
