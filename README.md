@@ -4,7 +4,7 @@
 
 Cross-channel LLM API prices and free AI credits, with evidence links and verification dates.
 
-Need More Tokens tracks what official APIs, aggregators, and relay/reseller sites actually charge for the same LLM — input, output, and cache prices per 1M tokens. As of 2026-12-19 it covers 2,906 channel prices across 733 models, plus 8 evidence-backed API free tiers, 40 coding-plan tiers from 13 providers, and cheapest-provider boards for 13 model families (each ranked within pricing lanes against the official price where one exists). (Counts change as data is re-verified; see the live site for current numbers.)
+Need More Tokens tracks what official APIs, aggregators, and relay/reseller sites actually charge for the same LLM — input, output, and cache prices per 1M tokens. As of 2026-12-20 it covers 2,906 channel prices across 733 models, plus 8 evidence-backed API free tiers, 40 coding-plan tiers from 13 providers, and cheapest-provider boards for 13 model families (each ranked within pricing lanes against the official price where one exists). (Counts change as data is re-verified; see the live site for current numbers.)
 
 This repository contains documentation, directory metadata and a dated data snapshot (see below). The service itself is a hosted, read-only remote MCP server and public REST API — there is nothing to install or run locally.
 
@@ -70,6 +70,23 @@ curl "https://www.needmoretokens.com/api/v1/models/anthropic-claude-haiku-4-5/pr
 # Lane-wise cheapest + usage total
 curl "https://www.needmoretokens.com/api/v1/models/anthropic-claude-haiku-4-5/cheapest?inputTokens=100000&outputTokens=20000&cacheHitRate=0.5"
 ```
+
+### Dataset endpoints
+
+Flat, cacheable dataset downloads (JSON, with CSV twins where shown):
+
+| Endpoint | Contents |
+|---|---|
+| `GET /api/v1/models.csv` | Model catalogue: coverage, evidence and freshness counts per model |
+| `GET /api/v1/providers` | Provider index |
+| `GET /api/v1/brands` | Brand index |
+| `GET /api/v1/coding-plans` / `.csv` | Coding-plan tiers with currency lanes and verification dates |
+| `GET /api/v1/free-tokens.csv` | Evidence-backed free tiers and credits |
+| `GET /api/v1/price-spread` | Price-spread report statistics by pricing lane |
+| `GET /api/v1/health` | Service health |
+
+Machine discovery: `/.well-known/api-catalog`, `/llms.txt`, and the
+OpenAPI 3.1 description above.
 
 ## How prices are compared (lanes)
 

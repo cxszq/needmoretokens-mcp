@@ -13,7 +13,7 @@ download, build, or run locally, and no API key or account is required.
 - What it answers: cross-channel LLM API prices (official APIs,
   aggregators, relay/reseller sites), evidence-backed free AI API tiers and
   credits, and token-cost estimates — every figure with evidence links and
-  a last-verified date. As of 2026-12-19: 2,906 channel prices across 733
+  a last-verified date. As of 2026-12-20: 2,906 channel prices across 733
   models, 8 evidence-backed API free tiers, 40 coding-plan tiers, and
   cheapest-provider boards for 13 model families.
 
@@ -108,3 +108,11 @@ and a last-verified date.
   REST API (no key, 60 requests/minute per IP): documentation at
   https://www.needmoretokens.com/en-US/api-docs and OpenAPI 3.1 at
   https://www.needmoretokens.com/api/openapi.json
+
+- Dataset downloads (no key): `GET /api/v1/models.csv`,
+  `GET /api/v1/providers`, `GET /api/v1/brands`,
+  `GET /api/v1/coding-plans` (also `.csv`),
+  `GET /api/v1/free-tokens.csv`, `GET /api/v1/price-spread`, and
+  `GET /api/v1/health` on https://www.needmoretokens.com — flat,
+  cacheable JSON/CSV for bulk inspection. Machine discovery:
+  `/.well-known/api-catalog` and `/llms.txt`.
